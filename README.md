@@ -8,7 +8,6 @@
 
 - **Search Movies:** Quickly find movies by title.  
 - **Movie Details:** View synopsis, release date, genres, cast, and ratings.  
-- **Watch Trailers:** Access official trailers from the movie card.  
 - **Responsive UI:** Works smoothly on desktop and mobile devices.  
 - **Interactive Cards:** Smooth hover effects and transitions for a polished feel.  
 - **Fallback Posters:** Default placeholder for movies without posters.  
